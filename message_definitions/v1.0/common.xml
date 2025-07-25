@@ -7896,8 +7896,18 @@
       <description>This Message Sent From PX4 to UI.</description>
       <field type="uint64_t" name="timestamp">Timestamp in milliseconds since system boot</field>
       <field type="uint8_t" name="gear">Control gear (0: Park, 1: Neutral, 2: Reverse, 3: Drive)</field>
+      <field type="uint8_t" name="gear_left">Control gear (0: Park, 1: Neutral, 2: Reverse, 3: Drive)</field>
+      <field type="uint8_t" name="gear_right">Control gear (0: Park, 1: Neutral, 2: Reverse, 3: Drive)</field>
       <field type="float" name="eboat_speed">Speed of eboat</field>
       <field type="float" name="eboat_heading">Heading of the boat</field>
+      <field type="uint16_t" name="motor_speed_left">Left motor speed rpm</field>
+      <field type="uint8_t" name="motor_direction_left">Left motor direction (0: CW, 1: CCW)</field>
+      <field type="uint16_t" name="motor_speed_right">Right motor speed rpm</field>
+      <field type="uint8_t" name="motor_direction_right">Right motor direction(0: CW, 1: CCW)</field>
+      <field type="uint16_t" name="motor_speed_bow">Bow motor speed rpm</field>
+      <field type="uint8_t" name="motor_direction_bow">Bow motor direction(0: CW, 1: CCW)</field>
+      <field type="float" name="steering_wheel">Steering wheel angle</field>
+      <field type="int8_t" name="boat_frame">Boat frame</field>
     </message>
     <message id="50011" name="UI_TO_PX4_IGNITION">
       <description>This Message Sent From UI to PX4 For Ignition Switch.</description>
